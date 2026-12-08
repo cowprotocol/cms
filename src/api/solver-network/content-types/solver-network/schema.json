@@ -63,6 +63,9 @@
       "relation": "manyToOne",
       "target": "api::solver-bonding-pool.solver-bonding-pool",
       "inversedBy": "solver_networks"
+    },
+    "solanaPayoutAddress": {
+      "type": "string"
     }
   }
 }
