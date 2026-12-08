@@ -14,7 +14,7 @@
       "name": "Apache 2.0",
       "url": "https://www.apache.org/licenses/LICENSE-2.0.html"
     },
-    "x-generation-date": "2026-08-19T19:16:22.814Z"
+    "x-generation-date": "2026-12-08T10:13:07.568Z"
   },
   "x-strapi-config": {
     "path": "/documentation",
@@ -1660,6 +1660,9 @@
                                             }
                                           }
                                         }
+                                      },
+                                      "solanaPayoutAddress": {
+                                        "type": "string"
                                       },
                                       "createdAt": {
                                         "type": "string",
@@ -7627,6 +7630,9 @@
                                                         }
                                                       }
                                                     },
+                                                    "solanaPayoutAddress": {
+                                                      "type": "string"
+                                                    },
                                                     "createdAt": {
                                                       "type": "string",
                                                       "format": "date-time"
@@ -11081,6 +11087,9 @@
                                           }
                                         }
                                       }
+                                    },
+                                    "solanaPayoutAddress": {
+                                      "type": "string"
                                     },
                                     "createdAt": {
                                       "type": "string",
@@ -17499,6 +17508,9 @@
                               }
                             }
                           }
+                        },
+                        "solanaPayoutAddress": {
+                          "type": "string"
                         },
                         "createdAt": {
                           "type": "string",
@@ -24966,6 +24978,9 @@
                             }
                           }
                         },
+                        "solanaPayoutAddress": {
+                          "type": "string"
+                        },
                         "createdAt": {
                           "type": "string",
                           "format": "date-time"
@@ -26206,6 +26221,9 @@
                                           }
                                         }
                                       },
+                                      "solanaPayoutAddress": {
+                                        "type": "string"
+                                      },
                                       "createdAt": {
                                         "type": "string",
                                         "format": "date-time"
@@ -26505,6 +26523,9 @@
                   }
                 ],
                 "example": "string or id"
+              },
+              "solanaPayoutAddress": {
+                "type": "string"
               }
             }
           }
@@ -27529,6 +27550,9 @@
                                         }
                                       }
                                     },
+                                    "solanaPayoutAddress": {
+                                      "type": "string"
+                                    },
                                     "createdAt": {
                                       "type": "string",
                                       "format": "date-time"
@@ -27729,6 +27753,9 @@
                 }
               }
             }
+          },
+          "solanaPayoutAddress": {
+            "type": "string"
           },
           "createdAt": {
             "type": "string",

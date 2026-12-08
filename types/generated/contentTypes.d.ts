@@ -1288,6 +1288,7 @@ export interface ApiSolverNetworkSolverNetwork extends Schema.CollectionType {
     > &
       Attribute.Required;
     payoutAddress: Attribute.String;
+    solanaPayoutAddress: Attribute.String;
     solver: Attribute.Relation<
       'api::solver-network.solver-network',
       'manyToOne',
