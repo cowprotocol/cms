@@ -65,7 +65,8 @@
       "inversedBy": "solver_networks"
     },
     "solanaPayoutAddress": {
-      "type": "string"
+      "type": "string",
+      "regex": "^[1-9A-HJ-NP-Za-km-z]{32,44}$"
     }
   }
 }
