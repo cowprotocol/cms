@@ -14,12 +14,18 @@
     "code": {
       "type": "string",
       "required": true,
-      "unique": true
+      "unique": true,
+      "column": {
+        "unique": true
+      }
     },
     "walletAddress": {
       "type": "string",
       "required": true,
-      "unique": true
+      "unique": true,
+      "column": {
+        "unique": true
+      }
     },
     "signedMessage": {
       "type": "text"
