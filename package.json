@@ -52,8 +52,9 @@
   "strapi": {
     "uuid": "e47cb3b3-cc8d-4b31-bc86-634b30862787"
   },
+  "packageManager": "yarn@1.22.22",
   "engines": {
-    "node": ">=18.0.0 <=20.x.x",
+    "node": ">=20.18.0 <=20.x.x",
     "npm": ">=6.0.0"
   }
 }
