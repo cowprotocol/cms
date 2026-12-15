@@ -25,7 +25,7 @@ sed -i '' -e "s/\"version\": \".*\"/\"version\": \"$VERSION\"/" lib/package.json
 
 # Build the library
 echo -e "\n🏗️ Build the library\n"
-yarn build:lib
+pnpm build:lib
 
 # Publish the library
 echo -e "\n🚀 Publish the library"

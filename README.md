@@ -13,7 +13,7 @@ Swagger Docs: <https://cms.cow.fi/swagger.html>
 Some requirements are:
 
 - Node v18 or v20 (use an LTS version)
-- Yarn
+- pnpm (`corepack enable` activates the pinned version)
 - PostgreSQL (optional), for local dev is easier to use sqlite3 (the default). Alternatively you can use PostgreSQL
 
 ## Run locally using sqlite3
@@ -25,7 +25,7 @@ The CMS relies on a database. The simplest is to use **Sqlite** for development 
 1. **Build the project** (required before running):
 
    ```bash
-   yarn build
+   pnpm build
    ```
 
 2. **Create a `.env` file** and set at least `APP_KEYS` (required for the app to start):
@@ -45,7 +45,7 @@ The CMS relies on a database. The simplest is to use **Sqlite** for development 
 3. **Start the dev server:**
 
    ```bash
-   yarn dev
+   pnpm dev
    ```
 
 4.  **Visit** <http://localhost:1337/admin> and create your local admin user.
@@ -72,7 +72,7 @@ Edit the .env file and set the database connection
 To start with the new database, you simply start the dev server:
 
 ```bash
-yarn dev
+pnpm dev
 ```
 
 # 👷‍♀️ Build
@@ -80,15 +80,15 @@ yarn dev
 Before running the server for the first time, you need to build it (see [Run locally using sqlite3](#run-locally-using-sqlite3) for the full setup). To build:
 
 ```bash
-yarn build
+pnpm build
 ```
 
 ## Run project (from a previous build)
 
-🚨 For this command to work you must first have a build in place. You can do this via the previous command, `yarn build`.
+🚨 For this command to work you must first have a build in place. You can do this via the previous command, `pnpm build`.
 
 ```bash
-yarn start
+pnpm start
 ```
 
 ## 🐳 Run with Docker
@@ -114,10 +114,10 @@ Strapi comes with a powerful CLI tooling
 
 ```bash
 # Check version of the Strapi CLI
-yarn strapi version
+pnpm strapi version
 
 # Help command
-yarn strapi help
+pnpm strapi help
 ```
 
 # Library
