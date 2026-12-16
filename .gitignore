@@ -93,6 +93,9 @@ pids
 logs
 results
 node_modules
+# pnpm falls back to a project-local store when $HOME is on a different mount
+# (common in devcontainers); never commit it.
+.pnpm-store
 .node_history
 
 ############################

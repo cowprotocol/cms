@@ -35,8 +35,11 @@ jobs:
       # Capped at 11.x: npm 12 requires Node >= 22, but Strapi 4 pins us to Node 20.
       - run: npm install -g "npm@^11"
 
+      # Activate the pnpm version pinned in package.json's packageManager field.
+      - run: corepack enable
+
       - name: Install dependencies
-        run: yarn install --frozen-lockfile
+        run: pnpm install --frozen-lockfile
 
       - name: Publish to npm
         run: scripts/publish-lib.sh
