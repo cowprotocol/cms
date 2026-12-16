@@ -7,7 +7,6 @@ ENV NODE_ENV=${NODE_ENV}
 RUN corepack enable
 WORKDIR /opt/
 COPY package.json pnpm-lock.yaml .npmrc ./
-COPY patches /opt/patches
 RUN pnpm install --prod --frozen-lockfile
 ENV PATH /opt/node_modules/.bin:$PATH
 WORKDIR /opt/app
